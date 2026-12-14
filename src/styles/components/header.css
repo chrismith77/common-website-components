@@ -14,3 +14,16 @@
 .header--minimal .header__main{justify-content:space-between}
 @media(max-width:47.99rem){.header__main,.header--centered .header__main{display:flex;flex-wrap:wrap}.header__nav{order:3;flex-basis:100%}}
 .header__utility a,.header__nav a{display:inline-block;padding:.5rem 0}
+
+/* Mobile menu toggle: hidden without JS, shown below the desktop breakpoint */
+.header__toggle { display: none; align-items: center; gap: .5rem; min-height: 2.75rem; padding: 0 var(--space-2); border: 2px solid var(--color-accent); background: var(--color-bg); color: var(--color-accent); border-radius: var(--button-radius); font: inherit; cursor: pointer; }
+.header__toggle-icon, .header__toggle-icon::before, .header__toggle-icon::after { display: block; width: 1.1rem; height: 2px; background: currentColor; content: ""; position: relative; }
+.header__toggle-icon::before { position: absolute; top: -.35rem; } .header__toggle-icon::after { position: absolute; top: .35rem; }
+@media (max-width: 47.99rem) {
+  .js .header__toggle { display: inline-flex; margin-left: auto; }
+  .js .header__nav { display: none; }
+  .js .header[data-menu-open] .header__nav { display: block; }
+  .js .header__nav ul { flex-direction: column; gap: 0; }
+  .js .header__nav a { display: block; padding: .75rem 0; }
+  .header__cta { order: 2; }
+}

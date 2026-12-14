@@ -348,6 +348,11 @@ const components: Record<string, any> = {"hero": Hero,"notice-bar": NoticeBar,"a
 ---
 <Base title="Component gallery">
   <nav class="g-nav">
+    <strong style="color:#fff">Samples:</strong>
+    <a href="/samples/content-led">Content-led</a>
+    <a href="/samples/ecommerce">Ecommerce</a>
+    <a href="/samples/minimal">Minimal</a>
+    <strong style="color:#fff">Components:</strong>
     {sections.map((s) => <a href={`#${s.id}`}>{s.title}</a>)}
   </nav>
   {sections.map((s) => {

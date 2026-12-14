@@ -7,9 +7,12 @@ const { variant = "" } = Astro.props;
   <div class="header__utility"><a href="#">Find near me</a><a href="#">Sign in</a></div>
   <div class="header__main">
     <a class="header__logo placeholder" href="#" style="--ratio:3/1">Logo</a>
-    <nav class="header__nav" aria-label="Primary">
+    <button class="header__toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="header__toggle-icon" aria-hidden="true"></span><span class="header__toggle-label">Menu</span></button>
+    <nav class="header__nav" id="primary-nav" aria-label="Primary">
       <ul><li><a href="#">Our wines</a></li><li><a href="#">Cocktails</a></li><li><a href="#">Our story</a></li><li><a href="#">Blog</a></li></ul>
     </nav>
     <a class="button header__cta" href="#">Where to buy</a>
   </div>
 </header>
+
+<script>import "../scripts/header";</script>
