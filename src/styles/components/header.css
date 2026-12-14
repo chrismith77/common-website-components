@@ -27,3 +27,13 @@
   .js .header__nav a { display: block; padding: .75rem 0; }
   .header__cta { order: 2; }
 }
+
+/* Mega-menu variant: first nav item reveals a wide panel (CSS only, opens on hover and keyboard focus) */
+.header__panel{display:none}
+@media (min-width: 48rem){
+  .header--mega .header__nav li{position:static}
+  .header--mega .header__main{position:relative}
+  .header--mega .header__panel{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3);position:absolute;inset:100% 0 auto;padding:var(--space-3);background:var(--color-bg);border:var(--border);visibility:hidden;opacity:0;z-index:30}
+  .header--mega .header__nav li:hover>.header__panel,.header--mega .header__nav li:focus-within>.header__panel{visibility:visible;opacity:1}
+  .header__panel ul{display:grid!important;gap:.25rem}.header__panel h3{font-size:var(--text-md);margin:0 0 var(--space-1)}
+}

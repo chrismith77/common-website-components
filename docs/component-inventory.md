@@ -73,6 +73,10 @@ RTD brands mostly use standard components and request custom sections, so these 
 2. **Ecommerce** brand site.
 3. **Minimal presence**: hero, where to buy, footer (the Au Courant case).
 
+## Build status
+
+P1 components are built. P2 components are built too: skip links and back to top, tagline strip, ship-to selector, awards and stats strip, testimonial, video block, newsletter sign-up, promo banner (covers new pack-size and occasion banners), product feature, and the header mega-menu variant. P3 items (FAQ, pairing steps, flavor finder, product detail, cart) are not built.
+
 ## Open questions for Chris
 
 - Which of the P1 items are missing from SFCC today? That decides what we polish and what we redo.

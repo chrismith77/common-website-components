@@ -1,5 +1,14 @@
 ---
 import Base from "../layouts/Base.astro";
+import SkipLinks from "../components/SkipLinks.astro";
+import TaglineStrip from "../components/TaglineStrip.astro";
+import ShipToSelector from "../components/ShipToSelector.astro";
+import StatsStrip from "../components/StatsStrip.astro";
+import Testimonial from "../components/Testimonial.astro";
+import VideoBlock from "../components/VideoBlock.astro";
+import NewsletterBand from "../components/NewsletterBand.astro";
+import PromoBanner from "../components/PromoBanner.astro";
+import ProductFeature from "../components/ProductFeature.astro";
 import Hero from "../components/Hero.astro";
 import NoticeBar from "../components/NoticeBar.astro";
 import AgeGate from "../components/AgeGate.astro";
@@ -344,7 +353,9 @@ const sections = [
   ]
  }
 ];
-const components: Record<string, any> = {"hero": Hero,"notice-bar": NoticeBar,"age-gate": AgeGate,"header": Header,"footer": Footer,"feature-block": FeatureBlock,"feature-cards": FeatureCards,"recipe-cards": RecipeCards,"article-cards": ArticleCards,"ugc-grid": UgcGrid,"brand-story": BrandStory,"product-grid": ProductGrid,"where-to-buy": WhereToBuy,"statement": Statement,"category-tiles": CategoryTiles,"flavor-showcase": FlavorShowcase,"responsible-notice": ResponsibleNotice,"hero-carousel": HeroCarousel};
+const extraSections = [{"id": "header-mega", "title": "Header: mega-menu (hover or focus \"Our wines\" on desktop)", "variants": [{"label": "Mega menu", "cls": "header--left header--mega"}]}, {"id": "skip-links", "title": "Skip links and back to top", "variants": [{"label": "Skip links + back-to-top bar (visible for demo)", "cls": "skip-links--bar"}, {"label": "Back-to-top as floating button", "cls": "skip-links--floating"}]}, {"id": "tagline-strip", "title": "Tagline strip", "variants": [{"label": "Static, text only", "cls": "tagline-strip--static"}, {"label": "With icons, accent background", "cls": "tagline-strip--accent"}, {"label": "Icons, plain background", "cls": "tagline-strip--icons"}]}, {"id": "ship-to-selector", "title": "Location / ship-to selector", "variants": [{"label": "Inline in header area", "cls": "ship-to--inline"}, {"label": "Stacked panel", "cls": "ship-to--panel"}]}, {"id": "stats-strip", "title": "Awards and stats strip", "variants": [{"label": "Big numbers", "cls": "stats--numbers"}, {"label": "Logos row", "cls": "stats--logos"}, {"label": "On accent background", "cls": "stats--numbers stats--accent"}]}, {"id": "testimonial", "title": "Pull quote / testimonial", "variants": [{"label": "Centered large", "cls": "quote--centered"}, {"label": "Left with rule", "cls": "quote--rule"}, {"label": "On surface, boxed", "cls": "quote--box"}]}, {"id": "video-block", "title": "Video / media block", "variants": [{"label": "Inline, text below", "cls": "video-block--inline"}, {"label": "Full width with overlay play", "cls": "video-block--full"}, {"label": "Split with text", "cls": "video-block--split"}]}, {"id": "newsletter-band", "title": "Newsletter sign-up", "variants": [{"label": "Inline band", "cls": "newsletter--band"}, {"label": "Centered stack", "cls": "newsletter--centered"}, {"label": "With image", "cls": "newsletter--image"}]}, {"id": "promo-banner", "title": "Promo banner (large)", "variants": [{"label": "Image with overlay text", "cls": "promo--overlay"}, {"label": "Side by side on surface", "cls": "promo--split"}, {"label": "New pack-size announcement (badge)", "cls": "promo--split promo--badge"}, {"label": "Half-width (place two side by side)", "cls": "promo--overlay promo--half"}]}, {"id": "product-feature", "title": "Product feature", "variants": [{"label": "Media left", "cls": "pfeature--left"}, {"label": "Media right", "cls": "pfeature--right"}, {"label": "Centered, stacked", "cls": "pfeature--stacked"}]}];
+sections.push(...extraSections);
+const components: Record<string, any> = {"header-mega": Header,"skip-links": SkipLinks,"tagline-strip": TaglineStrip,"ship-to-selector": ShipToSelector,"stats-strip": StatsStrip,"testimonial": Testimonial,"video-block": VideoBlock,"newsletter-band": NewsletterBand,"promo-banner": PromoBanner,"product-feature": ProductFeature,"hero": Hero,"notice-bar": NoticeBar,"age-gate": AgeGate,"header": Header,"footer": Footer,"feature-block": FeatureBlock,"feature-cards": FeatureCards,"recipe-cards": RecipeCards,"article-cards": ArticleCards,"ugc-grid": UgcGrid,"brand-story": BrandStory,"product-grid": ProductGrid,"where-to-buy": WhereToBuy,"statement": Statement,"category-tiles": CategoryTiles,"flavor-showcase": FlavorShowcase,"responsible-notice": ResponsibleNotice,"hero-carousel": HeroCarousel};
 ---
 <Base title="Component gallery">
   <nav class="g-nav">
