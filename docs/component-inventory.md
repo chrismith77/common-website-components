@@ -75,7 +75,7 @@ RTD brands mostly use standard components and request custom sections, so these 
 
 ## Build status
 
-P1 components are built. P2 components are built too: skip links and back to top, tagline strip, ship-to selector, awards and stats strip, testimonial, video block, newsletter sign-up, promo banner (covers new pack-size and occasion banners), product feature, and the header mega-menu variant. P3 items (FAQ, pairing steps, flavor finder, product detail, cart) are not built.
+P1 components are built. P2 components are built too: skip links and back to top, tagline strip, ship-to selector, awards and stats strip, testimonial, video block, newsletter sign-up, promo banner (covers new pack-size and occasion banners), product feature, and the header mega-menu variant. P3 components are built as well: FAQ accordion, pairing/how-to steps, flavor finder (filters results with a small script), product detail summary and cart/mini-cart. These are wireframes only, with no real commerce logic.
 
 ## Open questions for Chris
 
