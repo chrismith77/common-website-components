@@ -1,10 +1,10 @@
 ---
-// Hero carousel: same markup for every variant. Add one of: hero-carousel--overlay | hero-carousel--below to the root .hero-carousel element.
+// Hero carousel: same markup for every variant. Add one of: hero-carousel--overlay | hero-carousel--below | hero-carousel--overlay hero-carousel--arrows to the root .hero-carousel element.
 interface Props { variant?: string; autoplay?: number }
 const { variant = "", autoplay } = Astro.props;
 ---
 <section class={`hero-carousel ${variant}`} aria-roledescription="carousel" aria-label="Featured" data-carousel data-autoplay={autoplay}>
-  <ul class="hero-carousel__slides" tabindex="0" aria-label="Featured slides, scroll horizontally" data-carousel-track>
+  <ul class="hero-carousel__slides" tabindex="0" aria-label="Featured slides" data-carousel-track>
     <li class="hero-carousel__slide" aria-label="Slide 1"><div class="hero-carousel__media"><div class="placeholder" style="--ratio:21/9">Slide image</div></div><div class="hero-carousel__body"><h2 class="hero-carousel__title">Slide 1 headline</h2><a class="button" href="#">Find your flavor</a></div></li>
     <li class="hero-carousel__slide" aria-label="Slide 2"><div class="hero-carousel__media"><div class="placeholder" style="--ratio:21/9">Slide image</div></div><div class="hero-carousel__body"><h2 class="hero-carousel__title">Slide 2 headline</h2><a class="button" href="#">Find your flavor</a></div></li>
     <li class="hero-carousel__slide" aria-label="Slide 3"><div class="hero-carousel__media"><div class="placeholder" style="--ratio:21/9">Slide image</div></div><div class="hero-carousel__body"><h2 class="hero-carousel__title">Slide 3 headline</h2><a class="button" href="#">Find your flavor</a></div></li>
