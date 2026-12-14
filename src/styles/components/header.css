@@ -13,3 +13,4 @@
 .header--minimal .header__utility,.header--minimal .header__nav{display:none}
 .header--minimal .header__main{justify-content:space-between}
 @media(max-width:47.99rem){.header__main,.header--centered .header__main{display:flex;flex-wrap:wrap}.header__nav{order:3;flex-basis:100%}}
+.header__utility a,.header__nav a{display:inline-block;padding:.5rem 0}

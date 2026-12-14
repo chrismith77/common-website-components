@@ -5,10 +5,10 @@
   --color-surface: #f2f2f2;
   --color-surface-strong: #d9d9d9;
   --color-text: #1a1a1a;
-  --color-text-muted: #666;
+  --color-text-muted: #595959;
   --color-accent: #444;
   --color-on-accent: #fff;
-  --color-overlay: rgb(0 0 0 / 0.45);
+  --color-overlay: rgb(0 0 0 / 0.6);
 
   /* type */
   --font-heading: system-ui, sans-serif;

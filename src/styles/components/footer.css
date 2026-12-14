@@ -9,3 +9,4 @@
 .footer__legal{border-top:var(--border);padding:var(--space-2);font-size:var(--text-sm);text-align:center}.footer__legal ul{justify-content:center}.footer__legal p{margin:var(--space-1) 0 0}
 .footer--centered .footer__inner{text-align:center;grid-template-columns:1fr}.footer--centered .footer__logo{margin-inline:auto}.footer--centered ul{justify-content:center;flex-direction:row}
 .footer--compact .footer__inner{display:none}
+.footer a{display:inline-block;padding:.5rem 0}

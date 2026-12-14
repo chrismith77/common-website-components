@@ -5,7 +5,7 @@ const { variant = "" } = Astro.props;
 ---
 <section class={`cards ${variant}`}>
   <div class="cards__header"><h2 class="cards__title">Section heading</h2><a href="#" class="cards__all">View all</a></div>
-  <ul class="cards__list">
+  <ul class="cards__list" tabindex={variant.includes("carousel") ? 0 : undefined} aria-label={variant.includes("carousel") ? "Scrollable list" : undefined}>
     <li class="cards__item"><article class="card"><div class="card__media"><div class="placeholder" style="--ratio:4/3">Image</div></div><div class="card__body"><h3 class="card__title">Spritz</h3><p class="card__text">Short description.</p><a class="card__link" href="#">Discover</a></div></article></li>
     <li class="cards__item"><article class="card"><div class="card__media"><div class="placeholder" style="--ratio:4/3">Image</div></div><div class="card__body"><h3 class="card__title">Paloma</h3><p class="card__text">Short description.</p><a class="card__link" href="#">Discover</a></div></article></li>
     <li class="cards__item"><article class="card"><div class="card__media"><div class="placeholder" style="--ratio:4/3">Image</div></div><div class="card__body"><h3 class="card__title">Blush</h3><p class="card__text">Short description.</p><a class="card__link" href="#">Discover</a></div></article></li>
