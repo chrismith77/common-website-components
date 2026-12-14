@@ -32,3 +32,7 @@
 /* product: bottle image beside copy on a surface background */
 .hero--product { background: var(--color-surface); display: grid; }
 @media (min-width: 48rem) { .hero--product { grid-template-columns: 1.2fr 1fr; align-items: center; } .hero--product .hero__media { --ratio: 3 / 4; padding: var(--space-4); } }
+
+/* readable outline button on dark overlay */
+.hero--full-bleed .button--outline { color: inherit; }
+.hero--centered .hero__media { margin-bottom: var(--space-4); }
