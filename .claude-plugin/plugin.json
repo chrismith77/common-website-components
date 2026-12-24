@@ -1,0 +1,8 @@
+{
+  "name": "design-skills",
+  "description": "Design, security and process skills shared from the common-website-components repo: hallmark, impeccable, unslop, ui-ux-pro-max, security-audit, tdd, grill-me.",
+  "version": "1.0.0",
+  "author": { "name": "chrismith77" },
+  "repository": "https://github.com/chrismith77/common-website-components",
+  "skills": "./.claude/skills"
+}
