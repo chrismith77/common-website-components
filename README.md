@@ -22,7 +22,7 @@ The skills in `.claude/skills/` are packaged as a Claude Code plugin. In any oth
 
 ```
 /plugin marketplace add chrismith77/common-website-components
-/plugin install gallo-design-skills@chris-skills
+/plugin install design-skills@chris-skills
 ```
 
-Skills then appear as `gallo-design-skills:<name>` (hallmark, impeccable, unslop, ui-ux-pro-max, security-audit, tdd, grill-me). Run `/plugin marketplace update chris-skills` to pull changes. To copy them by hand instead, put the folders in `~/.claude/skills/`.
+Skills then appear as `design-skills:<name>` (hallmark, impeccable, unslop, ui-ux-pro-max, security-audit, tdd, grill-me). Run `/plugin marketplace update chris-skills` to pull changes. To copy them by hand instead, put the folders in `~/.claude/skills/`.

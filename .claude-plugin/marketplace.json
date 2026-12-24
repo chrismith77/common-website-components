@@ -3,7 +3,7 @@
   "owner": { "name": "chrismith77" },
   "plugins": [
     {
-      "name": "gallo-design-skills",
+      "name": "design-skills",
       "source": "./",
       "description": "Shared skills from common-website-components: hallmark, impeccable, unslop, ui-ux-pro-max, security-audit, tdd, grill-me.",
       "version": "1.0.0"
